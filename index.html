@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro AI</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,Helvetica,sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#020617,#0f172a,#1e3a8a);
+            color:white;
+            overflow-x:hidden;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:25px 8%;
+            background:rgba(255,255,255,.05);
+            backdrop-filter:blur(10px);
+            position:sticky;
+            top:0;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+            color:#60a5fa;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        h1{
+            font-size:60px;
+            margin-bottom:20px;
+        }
+
+        h1 span{
+            color:#38bdf8;
+        }
+
+        p{
+            max-width:700px;
+            font-size:20px;
+            line-height:1.7;
+        }
+
+        .btn{
+            margin-top:35px;
+            padding:16px 40px;
+            background:#2563eb;
+            border-radius:40px;
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#3b82f6;
+            transform:scale(1.05);
+        }
+
+        .services{
+            padding:80px 8%;
+        }
+
+        .services h2{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:40px;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:rgba(255,255,255,.08);
+            border-radius:20px;
+            padding:30px;
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            background:rgba(255,255,255,.12);
+        }
+
+        footer{
+            text-align:center;
+            padding:40px;
+            color:#cbd5e1;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">🚀 Astro AI</div>
+
+<div>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>Welcome to <span>Astro AI</span></h1>
+
+<p>
+AI-powered solutions with human precision.
+Helping students, creators and businesses with
+presentations, research, writing, design and much more.
+</p>
+
+<a class="btn" href="#">Get Started</a>
+
+</section>
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📊 Presentations</h3>
+<p>Professional AI presentations for school and business.</p>
+</div>
+
+<div class="card">
+<h3>📚 Research</h3>
+<p>Clear summaries and well-organized research documents.</p>
+</div>
+
+<div class="card">
+<h3>✍️ Writing</h3>
+<p>Articles, resumes, reports and AI-assisted content.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Design</h3>
+<p>Posters, thumbnails, logos and social media graphics.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Astro AI • Your Ideas. Powered by AI.
+
+</footer>
+
+</body>
+</html>
