@@ -73,12 +73,26 @@
         }
 
         h1{
-            font-size:60px;
+            font-size:72px;
+            font-weight:900;
+            line-height:1.1;
             margin-bottom:20px;
+            animation:fadeUp 1s ease;
+            text-shadow:0 0 30px rgba(56,189,248,.35);
+        }
         }
 
         h1 span{
-            color:#38bdf8;
+            @keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+            }color:#38bdf8;
         }
 
         p{
